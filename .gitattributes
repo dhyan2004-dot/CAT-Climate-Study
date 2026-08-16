@@ -1,0 +1,13 @@
+# Normalize line endings — Git stores LF internally, checks out CRLF on Windows
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+
+# Binary files — don't touch line endings at all
+*.pdf binary
+*.png binary
+*.nc binary
+*.xlsx binary
