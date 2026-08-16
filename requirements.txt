@@ -1,0 +1,12 @@
+pandas
+numpy
+xarray
+netCDF4
+openpyxl
+matplotlib
+scipy
+statsmodels
+pymannkendall
+tqdm
+dask[array]
+ecmwf-datastores-client

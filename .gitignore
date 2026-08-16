@@ -1,0 +1,33 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# ── CDS / API credentials — never commit these ──────────────
+.cdsapirc
+.env
+
+# ── Raw / intermediate data (large, regenerable) ────────────
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+era5_data/
+era5_temp_points/
+*.nc
+
+# ── Generated outputs (regenerable from src/) ───────────────
+figures/*
+!figures/.gitkeep
+results/*
+!results/.gitkeep
+
+# ── OS cruft ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
